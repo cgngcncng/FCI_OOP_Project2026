@@ -1,0 +1,4 @@
+6
+circle 4
+cube 5
+circle 6
